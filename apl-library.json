@@ -3,7 +3,7 @@
  "package": "fxpmath",
  "version": "1.0.0",
  "title": "مكتبة fxpmath للغة APL",
- "description": "مكتبة fxpmath للغة APL. كلمات عربية للغة APL تلف حزمة fxpmath.",
+ "description": "حساب النقطة الثابتة والعمليات الثنائية بأسماء عربية: الجمع والتحويل وحاصل الضرب.",
  "entry": "fxpmath_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
